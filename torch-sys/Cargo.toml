@@ -1,6 +1,6 @@
 [package]
 name = "torch-sys"
-version = "0.28.1"
+version = "0.29.0"
 authors = ["Laurent Mazare <lmazare@gmail.com>"]
 edition = "2021"
 build = "build.rs"

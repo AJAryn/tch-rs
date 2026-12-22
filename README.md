@@ -18,7 +18,7 @@ The code generation part for the C api on top of libtorch comes from
 
 ## Getting Started
 
-This crate requires the C++ PyTorch library (libtorch) in version *v2.15.0* to be available on
+This crate requires the C++ PyTorch library (libtorch) in version *v2.16.0* to be available on
 your system. You can either:
 
 - Use the system-wide libtorch installation (default).

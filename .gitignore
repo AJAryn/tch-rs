@@ -16,3 +16,6 @@ __pycache__
 *.so
 *.dylib
 llama-tokenizer.json
+
+.DS_Store
+.venv*
